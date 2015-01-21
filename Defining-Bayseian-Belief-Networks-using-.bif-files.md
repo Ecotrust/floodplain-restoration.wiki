@@ -1,6 +1,6 @@
 The [bayesian belief network library](https://github.com/Ecotrust/bayesian-belief-networks) used by this project used the [`.bif`](http://www.cs.cmu.edu/%7Efgcozman/Research/InterchangeFormat/Old/xmlbif02.html) file format standard. 
 
-*This document outlines the structure, interpretation and best practices for editing `.bif` files.*
+# This document outlines the structure, interpretation and best practices for editing `.bif` files
 
 
 ## Preamble
