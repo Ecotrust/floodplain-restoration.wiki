@@ -67,7 +67,7 @@ As an example, the line
 ```
 indicates that a suitable cost benefit is 13% probable given that the public is supportive but the property is costly and contaminated.
 
-Note that the probabilities typically add to `1.0` but they do not necessarily have to. 
+Note that the probabilities typically add to `1.0` in the case of two mutually exclusive yet comprehensive set of discrete states. But they do not necessarily have to. 
 
 ## Modeling expert opinion in a BBN
 
