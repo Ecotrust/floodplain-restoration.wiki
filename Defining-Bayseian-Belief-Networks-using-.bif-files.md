@@ -1,4 +1,4 @@
-The [bayesian belief network library](https://github.com/Ecotrust/bayesian-belief-networks) used by this project used the [`.bif`](http://www.cs.cmu.edu/%7Efgcozman/Research/InterchangeFormat/Old/xmlbif02.html) file format standard. **This document outlines the structure, interpretation and best practices for editing `.bif` files**
+The [bayesian belief network library](https://github.com/Ecotrust/bayesian-belief-networks) used by this project used the [`.bif`](http://www.cs.cmu.edu/%7Efgcozman/Research/InterchangeFormat/Old/xmlbif02.html) file format standard. This document outlines the structure, interpretation and best practices for editing `.bif` files and is required reading for anyone editing the underlying model of the floodplain restoration tool. 
 
 
 ## Preamble
